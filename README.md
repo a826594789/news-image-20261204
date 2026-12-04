@@ -1,260 +1,237 @@
-[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![rank](https://make.fun/badge/news-image-20261203/a826594789/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![reward](https://make.fun/badge/news-image-20261203/a826594789/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/a826594789/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/a826594789/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-# The World in One Day — Thursday 3 December 2026
+# The World in One Day — Friday 4 December 2026
 
-A single front page that sums up Thursday 3 December 2026 in 29 dated,
-sourced stories — 13 in detail and 16 more in the list — made for the
-[make.fun bounty](https://make.fun/bounty/news-image-20261203)
-"Sum up 3 December's world news in one image".
+A single front page that sums up Friday 4 December 2026 in 45 dated,
+sourced stories — 13 in detail and 32 more in the list — made for the
+[make.fun bounty](https://make.fun/bounty/news-image-20261204)
+"Sum up 4 December's world news in one image".
 
-![The World in One Day — Thursday 3 December 2026](entry.png)
+![The World in One Day — Friday 4 December 2026](entry.png)
 
 ## The 13 stories in detail
 
-### 1. Japan services slow to a six-month low — PMI 50.9
+### 1. India's central bank hikes repo rate 50 bps to 6.00%
 
-Japan's service-sector growth decelerated to a six-month low in November,
-while business confidence dropped to its lowest since the early stage of
-the COVID-19 pandemic, according to the final S&P Global survey released
-on Thursday 3 December. The final au Jibun Bank Japan Services PMI eased
-to 50.9 in November from 51.7 in October — still above the 50.0 line
-separating expansion from contraction. The composite output index fell to
-51.7 from 52.1.
+The Reserve Bank of India's Monetary Policy Committee raised the benchmark
+repo rate by 50 basis points to 6.00% on Friday — its biggest hike since
+September 2022 and second straight increase — as retail inflation breached
+the 6% upper tolerance band. The vote was 5–1, with the stance kept at
+"calibrated tightening". The bank also lifted its FY2026-27 GDP growth
+forecast to 7.5% from 7.1%. India chose inflation over growth — the world's
+fastest-growing major economy is tightening while the US Fed is expected to
+hike next week too.
 
-*Sources: Reuters, S&P Global — CONFIRMED*
+*Sources: RBI, The Hindu, Economic Times, Business Standard — OFFICIAL*
 
-### 2. India's Rajya Sabha passes the delimitation bill 177–65
+### 2. At least 62 killed in Indonesia's Papua riots; 11,111 displaced
 
-Parliament cleared one of the biggest electoral restructurings since
-Independence on Thursday, as the Rajya Sabha passed the delimitation-linked
-Constitution (132nd Amendment) Bill 177–65, with 242 members voting and
-none abstaining — 15 votes above the two-thirds threshold of 162. The
-package expands the Lok Sabha to a maximum of 850 seats (from 543) and
-implements 33% reservation for women in the Lok Sabha and state assemblies
-from the 2029 general election. Debate ran 16+ hours over two days; the
-House then adjourned sine die.
+At least 62 people were killed and 69 injured in riots across Indonesia's
+Papua region since Tuesday, national police said on Friday. Wamena, in the
+Highlands, recorded the highest toll with 39 deaths. More than 11,100
+people have been displaced. The unrest followed an attack on a Papuan
+student dormitory in Kendari and false reports that 18 students had died.
 
-*Sources: The Hindu, Times of India, The Tribune, News18 — CONFIRMED*
+*Sources: Reuters, AFP — CONFIRMED*
 
-### 3. Russian drone strike hits Kyiv shopping mall: 5 killed, 26 injured
+### 3. Fire at Russia's main nuclear research centre kills five
 
-A Russian drone/missile strike hit the roof of a shopping mall in Kyiv's
-Obolonskyi district on Thursday morning, setting it on fire; the mall sits
-directly above the Heroiv Dnipra metro station. Kyiv Mayor Vitali Klitschko
-said 4 people were killed at the mall and 26 injured (17 hospitalised);
-the Kyiv City Military Administration reported a 5th person killed
-elsewhere in the morning's attacks. This is a new 3 December attack —
-distinct from the 2 December strikes (24 dead) and the 1 December strikes
-(5 dead).
+Five employees were killed in a fire at Russia's main nuclear research
+centre in Sarov, about 400 km east of Moscow, emergency services said on
+Friday. The centre said the fire broke out at a non-nuclear industrial
+site and there was no radiation hazard and no wider threat.
 
-*Sources: Reuters, Kyiv Independent, Ukrainska Pravda — CONFIRMED*
+*Sources: AP, Russian emergency services, the research centre — CONFIRMED*
 
-### 4. Nepal declares 3,915 missing dead from August floods; toll now 5,366
+### 4. 40 nations meet in Paris to squeeze Russia's 'shadow fleet'
 
-Nepal's disaster authority formally declared dead 3,915 people missing
-after the catastrophic glacial flood of 26 August, taking the country's
-toll to 5,366 — its worst disaster since the 2015 earthquake. Of those
-declared dead, 3,292 are Nepali (from 48 districts) and 623 are foreigners
-from 19 countries, including 213 from India, 85 from China, 69 from the
-US, 54 from Ukraine and 54 from Malaysia. Authorities had recovered 1,451
-bodies; only 112 formally identified.
+France and Britain co-hosted ministers from about 40 countries in Paris on
+Friday to step up action against Russia's "shadow fleet" of ageing oil
+tankers. The UK and EU have already sanctioned more than 600 vessels;
+France has boarded six in the past year. Allies also pushed a "reverse
+maritime services ban" to stop ships supplying Russia with petrol and
+diesel, as part of the EU's 22nd sanctions package.
 
-*Sources: AFP, Reuters, Al Jazeera — CONFIRMED*
+*Sources: Reuters, AP — CONFIRMED*
 
-### 5. WMO: strongest El Niño since 1950 to persist into 2027
+### 5. Iran says three tankers hit mines in Strait of Hormuz
 
-The strongest El Niño since modern records began in 1950 is expected to
-persist well into next year, the World Meteorological Organization said on
-Thursday, prolonging extreme heat, floods and droughts. Near-100% chance
-conditions continue through March 2027; 90% for February–April, 80% for
-March–May. Sea surface temperatures in the central/eastern equatorial
-Pacific are forecast to average a record +3.6°C above normal between
-December and February. WMO warned El Niño could push an additional 49
-million people into acute food insecurity by end-2027.
+Iran's Revolutionary Guard Navy said three tankers were hit by explosions
+and fires after striking naval mines in the Strait of Hormuz since Thursday
+night. The claims could not be independently verified. Separately, US
+Central Command said its forces have turned back 163 commercial vessels
+enforcing the naval blockade on Iranian ports.
 
-*Sources: WMO, Reuters, BBC — CONFIRMED*
+*Sources: IRGC via Iranian state TV; CENTCOM via Gulf News — CLAIM (mine
+strikes); the 163 turned-back vessels are REPORTED*
 
-### 6. Hong Kong logs hottest December day on record: 28.9°C
+### 6. South Korea court cuts Yoon's jail term to 23 years in drone case
 
-Hong Kong logged its hottest December day since records began in 1884 —
-28.9°C at the Hong Kong Observatory (Tsim Sha Tsui) at 14:30 local,
-beating the previous December record of 28.7°C (1 Dec 1953). Temperatures
-topped 29°C in parts of the city and hit 32.1°C at Yuen Long Park. The
-city also recorded its warmest autumn on record.
+A South Korean appeals court on Friday reduced former President Yoon Suk
+Yeol's prison sentence to 23 years for ordering drones to fly over North
+Korea to help create a pretext for his failed December 2024 martial law
+declaration.
 
-*Sources: Hong Kong Observatory via AFP, CNA, SCMP — CONFIRMED*
+*Sources: Reuters, Yonhap — CONFIRMED*
 
-### 7. England's flu wave: record 3,834 patients a day in hospital
+### 7. Bitcoin falls to two-year low as AI encryption fears spread
 
-NHS England's first winter situation report of the season, published
-Thursday, shows an average of 3,834 flu patients in hospital beds in
-England each day in the week ending 29 November — the highest ever for
-this point in winter — including 139 in critical care. That is more than
-double the same week in 2025 (1,717; 69 critical). A record 17.4 million
-flu vaccinations have been given this autumn. Health Secretary Yvette
-Cooper: flu has "hit early and harder this year."
+Bitcoin fell 2.5% to $52,358 on Friday, extending an overnight plunge of 9%
+to its lowest in two years, after tech firms warned AI could break today's
+encryption and the NSA issued a cybersecurity advisory. Asian shares rose
+anyway — Japan's Nikkei up 0.7% to a one-month top, South Korea's Kospi
+up 2.7%.
 
-*Sources: NHS England, BBC, The Guardian — CONFIRMED*
+*Sources: Reuters — CONFIRMED*
 
-### 8. UK to ban ransomware payments for public bodies and critical infrastructure
+### 8. China warns US against a 'technological iron curtain'
 
-The UK government announced plans to ban ransomware payments by
-public-sector bodies and critical national infrastructure providers —
-schools, councils, hospitals, power stations and transport hubs — under
-a National Cyber Action Plan to be published later this month, with
-legislation in the National Security Bill. The ban would cover
-data-extortion attacks too. The ban is not yet law.
+China warned on Friday against creating a "technological iron curtain"
+through export controls, foreign ministry spokesman Guo Jiakun told a news
+conference in Beijing, hours after Nvidia CEO Jensen Huang's congressional
+hearing on alleged chip smuggling to China. Beijing also proposed export
+controls on Chinese AI tools trained with sensitive data. (Huang's hearing
+itself was 3 December; only China's 4 December response is the news here.)
 
-*Sources: GOV.UK, BBC, Politico — CONFIRMED*
+*Sources: Gulf News (AFP), Chinese foreign ministry — CONFIRMED*
 
-### 9. Nvidia's Jensen Huang faces the US Senate — 15:00 UTC
+### 9. Philippines' VP Sara Duterte takes the stand in impeachment trial
 
-Nvidia CEO Jensen Huang testifies publicly before the US Senate Banking
-Committee at 10:00 ET (15:00 UTC) on Thursday in his first public
-congressional hearing, titled "Protecting America's AI Advantage:
-Oversight of US Export Controls." In prepared remarks published 3
-December, Huang plans to say he "did not see clearly enough, until
-recently, Nvidia's place in geopolitics." The hearing had not yet begun
-when this page was drawn; the outcome is not shown as fact.
+Vice President Sara Duterte took the witness stand for the first time on
+Friday, on day 49 of her impeachment trial, to answer allegations of
+P817.87 million (about $13.9m) in unexplained wealth and false asset
+declarations. She said only she could answer the questions about her
+wealth. A verdict could come before Congress adjourns on 18 December.
 
-*Sources: Reuters, NPR, Al Jazeera — CONFIRMED (hearing scheduled; outcome pending)*
+*Sources: Philstar, Inquirer, Nikkei Asia, CNA — CONFIRMED*
 
-### 10. Malaysia's ex-PM Muhyiddin acquitted of sedition
+### 10. Klay Thompson passes Ray Allen for third on NBA three-point list
 
-A Malaysian court acquitted former Prime Minister Muhyiddin Yassin of a
-sedition charge on Thursday, after the prosecution withdrew the charge
-following a pardon decree by former king Al-Sultan Abdullah. Muhyiddin,
-who led Malaysia for 17 months in 2020–21, had pleaded not guilty in
-August 2024 to allegedly insulting the then-king in a political speech.
-The court granted a full acquittal, though prosecutors had sought only a
-discharge not amounting to acquittal.
+Klay Thompson hit his 2,974th career three-pointer in the third quarter as
+the Miami Heat beat the Washington Wizards 125–121 on Thursday night,
+moving past Ray Allen's 2,973 into third on the NBA's all-time list —
+behind only Stephen Curry (4,291) and James Harden (3,442). He finished
+the night on 2,975. By UTC the game belongs to Friday 4 December.
 
-*Sources: Reuters, Bernama — CONFIRMED*
+*Sources: AP, ESPN — CONFIRMED*
 
-### 11. Nvidia lawyer: Chinese tech giants shaped US chip-sale guardrails
+### 11. Kyiv marks a day of mourning for victims of this week's strikes
 
-China's Alibaba and ByteDance had input into feedback given to the Trump
-administration this year on conditions for sales of Nvidia AI chips to
-China, a congressional committee said on Thursday, releasing a summary of
-closed-door testimony by Nvidia's top lawyer Tim Teter. The administration
-approved shipments of nearly 900,000 Nvidia and AMD chips to Chinese
-companies from December 2025–May 2026. The testimony itself was Wednesday
-2 December; the 3 December event is the committee's release of the summary.
+Friday 4 December was declared a day of mourning in Kyiv for the 15 people
+killed in Russian attacks on the capital on 2 and 3 December, the Kyiv City
+Military Administration said. A drone strike on the Oasis shopping centre
+on Thursday killed five people and injured 31. The mourning day is the
+4 December news; the mall attack itself was 3 December.
 
-*Sources: Reuters, BBC, House Foreign Affairs Committee — CONFIRMED*
+*Sources: Ukrainska Pravda, Kyiv City Military Administration — OFFICIAL*
 
-### 12. India markets fall for a third day ahead of RBI decision
+### 12. OECD lifts 2026 global growth forecast to 3.2%
 
-Indian equities fell for a third straight session on Thursday as investors
-turned cautious ahead of the Reserve Bank of India's policy decision on
-Friday 4 December. The Sensex closed down 263.32 points (−0.31%) at
-83,367.37 and the Nifty down 21.50 (−0.08%) at 25,648.50; the rupee ended
-almost unchanged at 92.97 per dollar.
+The OECD raised its 2026 global growth forecast to 3.2% from 2.9% in
+September, saying the world economy kept expanding despite the energy
+shock from the US war against Iran, when Tehran effectively closed the
+Strait of Hormuz. It also lifted its 2027 forecast to 3.0%.
 
-*Sources: Moneycontrol, CNBC-TV18, The Hindu BusinessLine — CONFIRMED*
+*Sources: OECD via Gulf News — REPORTED*
 
-### 13. Kim Jong Un's Tianjin tour runs into a third day — departure unclear
+### 13. UN still has no deal on next secretary-general as deadline nears
 
-Kim Jong Un's first state visit to China extended into a third day in
-Tianjin, where he toured industrial facilities, an urban-planning
-exhibition, the port and the Ancient Culture Street on 2–3 December.
-Conflicting reports on his departure: Yonhap, citing sources, said Kim
-boarded his armoured train late Wednesday night; Xinhua later said he
-remained in Tianjin on Thursday. Neither Pyongyang nor Beijing has
-confirmed his return route. Reports differ — no return is asserted here.
+December has arrived and the UN Security Council still cannot agree on a
+successor to Secretary-General António Guterres, who ends a 10-year stint
+at the end of the month. Eight candidates are in the running for a term
+starting 1 January, and the UN has given no indication of what happens if
+no one is chosen by 31 December.
 
-*Sources: Xinhua, Yonhap, NewsPim — REPORTED*
+*Sources: AP — REPORTED*
 
-## Also on Thursday 3 December — 16 more dated stories
+## Also on Friday 4 December — 32 more dated stories
 
-1. Argentina's golden passport, with a Schengen catch: migration firms
-   advising Argentina on a citizenship-by-investment scheme recommended
-   restricting eligibility to applicants who can already travel freely in
-   Europe's Schengen area. Programme: $350,000 non-refundable contribution
-   or $800,000 public bond. *(Reuters, 10:08 UTC)*
-2. Walmart names Rohit Bhagat as Flipkart CEO. *(Reuters, 04:53 UTC)*
-3. Serbia's Russian-owned NIS seeks a US sanctions waiver extension; its
-   current waiver expires 11 December. *(Reuters, 08:50 UTC)*
-4. Audi & VW boards to meet on the US plant next week: Audi's supervisory
-   board meets Monday, VW's on 10 December, expected to discuss Audi's
-   controversial $4bn assembly plant in Georgia. *(Reuters)*
-5. Hartlepool nuclear: 12 advanced reactors backed — the UK government
-   endorsed Centrica/X-energy's plan for up to 12 advanced modular
-   reactors at Hartlepool, powering 1.5m homes and supporting 2,500 jobs.
-   *(GOV.UK/Centrica)*
-6. Settlers return to demolished West Bank outposts: Israeli settlers
-   swiftly returned and rebuilt several of the six outposts the military
-   demolished on 2 December; all 13 arrested settlers released. The
-   demolition itself was 2 December — only the return is 3 December news.
-   *(Reuters)*
-7. Asian markets: rally stretches to a sixth day — MSCI Asia-Pacific
-   ex-Japan +0.2%, Kospi +0.8%, Nikkei +0.5% in early trade. *(Reuters)*
-8. Tech giants urge post-quantum encryption "as soon as possible" —
-   OpenAI, Anthropic, Microsoft and Google among those calling for
-   stronger encryption standards. *(BBC, 10:52 UTC)*
-9. Bielle-Biarrey to miss the Six Nations after a leg break, sustained in
-   the Nations Championship final win over South Africa. *(BBC, 11:35 UTC)*
-10. Ref admits VAR error over Gyokeres' handball in Arsenal vs Man City.
-    *(BBC, 10:02 UTC)*
-11. England "convinced" of 2017–18 Ashes ball-tampering, says former coach
-    Paul Farbrace — the claim is the 3 December news, not the alleged
-    tampering. *(BBC)*
-12. Northern Ireland nurses begin work-to-rule from 3 December — working
-    contracted hours only, no overtime — over the Stormont executive's
-    failure to implement the 2026–27 pay award; 93% of voting members
-    backed action. *(RCN/BBC)*
-13. PM Burnham to meet NI leaders over the budget deadlock on Thursday 3
-    December — 8 months into the financial year with no agreed Executive
-    budget. *(Belfast Telegraph — scheduled meeting; outcome not yet known)*
-14. Markets data — Brent $95.33, bitcoin $59,004, Fed hike odds 91.3%.
+1. MiniMax shares jump 42% as M4 debuts; DeepSeek may keep top models
+   closed. *(OneTurn)*
+2. China proposes rules on emotional bonds with robots: bots must say they
+   are not human. *(OneTurn)*
+3. Pakistan PM Shehbaz Sharif arrives in Tehran for talks. *(Gulf News live)*
+4. Iran threatens network-wide response to US blockade. *(Gulf News live)*
+5. Saudi air defences intercept Houthi cruise missile over Riyadh, second
+   night in a row. *(Gulf News)*
+6. Egypt, Oman discuss regional tensions and closer coordination.
+   *(Gulf News live)*
+7. NYC Mayor Mamdani condemns settler attack on West Bank church in Taybeh.
+   *(Gulf News live)*
+8. El Salvador's economy takes off after gang crackdown — but many are left
+   behind. *(AP)*
+9. In Nazareth, Christians prepare for Christmas and hope for a new Israeli
+   government. *(AP)*
+10. Tunisia tenders to buy 125,000 tons of wheat and 75,000 tons of feed
+    barley; offers due today. *(Reuters)*
+11. US sets mixed 4×100m freestyle relay world record 1:26.03; Kate Douglass
+    wins fifth title (200m breaststroke 2:13.32). *(Swimming World Magazine)*
+12. Australian Open golf: Joaquin Niemann leads at 8-under 134 after round
+    two; Rory McIlroy six back. *(AP)*
+13. Andhra and Baroda reach Syed Mushtaq Ali Trophy final (6 Dec); Andhra
+    beat Punjab by five wickets. *(BCCI)*
+14. Chiefs beat Rams 17–10 on Thursday night (game ended 4 Dec UTC). *(AP)*
+15. Modi visits Tirupati temple; 61st police chiefs' conference opens
+    (4–6 Dec). *(CV Telugu News)*
+16. Trump to speak at TSMC groundbreaking in Arizona (scheduled 12:05 MST =
+    19:05 UTC). *(White House schedule — scheduled, not yet held)*
+17. German FM Wadephul to visit China on 7 Dec; Polish PM Tusk to visit
+    7–9 Dec (announced today). *(Xinhua)*
+18. China to map out 2027 economic plans; Politburo to meet; ~4.5% growth
+    target expected. *(Business Times)*
+19. US stock futures slip ahead of jobs report; Nasdaq-100 down 1.72%.
+    *(Stocktwits)*
+20. Nikkei up 0.7% to one-month top (+5.6% on the week); Kospi up 2.7%.
     *(Reuters)*
-15. Eisenkot back on track as Bennett allies split: all six of Bennett's
-    faction partners break with him on Thursday morning and will negotiate
-    directly with Eisenkot. *(Reuters)*
-16. Seoul: China is unlikely to have accepted North Korea as a nuclear
-    weapons state, South Korea's presidential office says. *(Reuters/Yonhap)*
+21. Brent crude $93.13, WTI $84.47 after overnight tumble. *(Reuters)*
+22. US dollar index 105.11, highest since March 2025. *(Reuters)*
+23. Two-year US Treasury yield 4.8832%. *(Reuters)*
+24. Remains of six Indigenous people flown home to French Guiana (handover
+    ceremony was Thursday). *(Daily Fox News)*
+25. Trump administration investigates 28 US colleges over race-based
+    affinity housing. *(AP)*
+26. Trump's East Potomac Park golf course plan approved despite overwhelming
+    public opposition. *(AP)*
+27. Red Wings match offer sheet, keep Simon Edvinsson. *(AP)*
+28. McDavid scores and adds two assists as Oilers beat Capitals 4–2. *(AP)*
+29. Golden Knights beat Mammoth 6–1; Shea Theodore scores twice. *(AP)*
+30. US November jobs report due 13:30 UTC; consensus +90,000 jobs,
+    unemployment 4.1%. *(Reuters — scheduled; results not yet out)*
+31. UN chief warns of Gaza flooding as winter sets in. *(Gulf News live)*
+32. Michigan plans to name Derek Kerr interim athletic director. *(AP)*
 
 ## The day in numbers
 
-- **177–65** — Rajya Sabha passes India's delimitation bill (242 voted,
-  0 abstentions; threshold 162).
-- **850** — maximum Lok Sabha seats after delimitation (from 543); 33%
-  reserved for women from 2029.
-- **5,366** — Nepal's August-flood death toll after 3,915 missing declared dead.
-- **50.9** — Japan services PMI, November (6-month low; October 51.7).
-- **28.9°C** — Hong Kong's hottest December day on record (since 1884).
-- **3,834** — flu patients a day in English hospitals, a record for this
-  time of year (vs 1,717 in 2025).
+- **62** — people killed in the Papua riots, confirmed by Indonesian police
+  on 4 December (Reuters/AFP).
+- **+50 bps** — the RBI's hike, taking the repo rate to 6.00%, its biggest
+  single hike since September 2022.
+- **$52,358** — bitcoin's price, a two-year low after a 9% overnight plunge.
+- **163** — commercial vessels US Central Command says it turned back in
+  the Iran blockade.
+- **600+** — shadow-fleet vessels sanctioned by the UK and EU.
+- **2,974** — Klay Thompson's career three-pointers after passing Ray Allen.
 
 ## Date check
 
-Excluded because they are not 3 December news: Botswana's 41 dead
-elephants (statement 2 Dec), Norway's Labour Party ousting the Nobel Peace
-Prize chair (2 Dec), Trump's posthumous pardon of boxer Joe Louis (2 Dec),
-the LNG carrier Glasgow hit by a projectile (2 Dec), Trump school-lunch
-rules (2 Dec), Ford's 704,152-SUV recall (2 Dec), the demolition of six
-West Bank settler outposts (2 Dec — only the settlers' return is 3 Dec),
-the UN chief's Horn of Africa famine appeal (2 Dec), the Wallis Annenberg
-Wildlife Crossing opening in Los Angeles (2 Dec), the Sussexes denied extra
-UK police protection (2 Dec), Chi McBride's death (2 Dec), the UK Parliament
-smart-glasses ban (2 Dec), the Saudi–Qatar defence pact (signed 30 Nov),
-Nick Reiner's court filing (1 Dec), the US not inviting IMF/World Bank heads
-to the G20 (2 Dec), the BBC review of Israel–Palestine coverage (2 Dec),
-Rubio warning against widening the Ukraine war at NATO (2 Dec), the Buffett
-and Caine deaths (1 Dec), the Lok Sabha 363–166 vote (1 Dec), the Epstein
-House vote 419–4 (1 Dec), the Oxford Word of the Year "slopaganda" (1 Dec),
-Schumer 38–12 (1 Dec), the Mauritania boat sinking, ≥224 dead (1 Dec).
+Excluded because they are not 4 December news: the Kyiv Oasis mall attack
+(3 Dec), the DoorDash AI breach disclosure (3 Dec), Jensen Huang's Senate
+hearing (3 Dec), the Gaza stabilisation-force briefing (3 Dec), Russia
+summoning the UK and French ambassadors (3 Dec), the Chutkan ruling blocking
+Trump's memorial arch (3 Dec), the Paris "human zoo" remains handover
+ceremony (3 Dec), and Beijing's six single-day swimming world records
+(3 Dec).
 
-Not yet happened on 3 December: the RBI policy decision (Friday 4 Dec,
-10:00 IST), the Klay Thompson milestone game (3 Dec evening EST = 4 Dec
-UTC), the Paris shadow-fleet conference (4 Dec), and the outcome of the
-Huang Senate hearing (begins 15:00 UTC).
+Not yet happened on 4 December: Trump's Reagan Forum keynote (4 Dec 16:00
+PST = 5 Dec 00:00 UTC), the Reagan Forum's main day (5 Dec), the White
+House Christmas reception (5 Dec), the police chiefs' conference second day
+(5 Dec), and the Australian Open golf third round (5 Dec).
 
-Hour not proven: Kim Jong Un's departure from Tianjin (reports conflict),
-the Nepal declaration's "Wednesday" wording (Kyodo) against the Thursday
-announcement (AFP/Reuters/Al Jazeera), and the wildlife-crossing ceremony hour.
+Hour not proven: Edmundo González's return to Venezuela, the Gaia BH27
+black-hole claim, Trump's "certainly makes sense" remark on Israel resuming
+strikes on Iran, and the exact hour the Sarov fire broke out.
 
 ## How it is built
 
@@ -267,9 +244,9 @@ that is all it does. It uses only the Python standard library
 (`os`, `shutil`, `hashlib`).
 
 Confidence key: OFFICIAL = official record; CONFIRMED = two or more
-outlets; REPORTED = one source; CLAIM = unverified rumour.
+outlets; REPORTED = one source; CLAIM = unverified claim.
 Scenes are drawn illustrations, not photographs. No speculation is
-shown as fact.
+shown as fact. All dates are UTC, 4 December 2026.
 
 ## Run it
 

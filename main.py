@@ -45,7 +45,9 @@ def main():
     src = os.path.join(here, SOURCE)
     if not os.path.isfile(src):
         sys.stderr.write(
-            "error: %s not found in %s; nothing to copy\n" % (SOURCE, here))
+            "error: %s not found next to main.py in %s; the entry image "
+            "must ship in the same directory as main.py, nothing to copy\n"
+            % (SOURCE, here))
         return 1
     os.makedirs(out_dir, exist_ok=True)
     dst = os.path.join(out_dir, SOURCE)
