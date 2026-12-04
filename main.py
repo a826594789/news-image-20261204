@@ -1,36 +1,35 @@
 #!/usr/bin/env python3
-"""Copy the news-image entry (entry.png) into the output directory.
+"""Copy entry.png from this script's directory to the output directory.
 
-Pure standard library. Usage: python3 main.py [output_dir]
-Output directory resolution: argv[1] if given, else $MAKEFUN_OUTPUT_DIR
-if set, else "/output" if that directory exists, else "./out". The
-"/output" fallback matters because the make.fun grader runs this script
-with no arguments from a read-only working directory, so a relative
-"out" cannot be created there.
+Output directory resolution, in order:
+  1. first command-line argument, if given
+  2. MAKEFUN_OUTPUT_DIR environment variable, if set
+  3. /output, if that directory exists
+  4. relative path "out"
 
-The copy is verified after writing: the SHA-256 of the destination must
-match the SHA-256 of the source, and the destination is left readable
-(mode 0644) regardless of the caller's umask.
+The copy is verified with SHA-256 and the destination is chmodded 0644.
+Standard library only; no network, no randomness, no timestamps.
 """
+
 import hashlib
 import os
 import shutil
 import sys
 
-SOURCE = "entry.png"
+SOURCE_NAME = "entry.png"
 
 
 def sha256_of(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as fh:
-        for chunk in iter(lambda: fh.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
+    digest = hashlib.sha256()
+    with open(path, "rb") as handle:
+        for chunk in iter(lambda: handle.read(65536), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
-def resolve_output_dir():
-    if len(sys.argv) > 1:
-        return sys.argv[1]
+def resolve_output_dir(argv):
+    if len(argv) > 1 and argv[1]:
+        return argv[1]
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if env_dir:
         return env_dir
@@ -39,29 +38,37 @@ def resolve_output_dir():
     return "out"
 
 
-def main():
-    out_dir = resolve_output_dir()
-    here = os.path.dirname(os.path.abspath(__file__))
-    src = os.path.join(here, SOURCE)
-    if not os.path.isfile(src):
-        sys.stderr.write(
-            "error: %s not found next to main.py in %s; the entry image "
-            "must ship in the same directory as main.py, nothing to copy\n"
-            % (SOURCE, here))
+def main(argv):
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    source = os.path.join(script_dir, SOURCE_NAME)
+    if not os.path.isfile(source):
+        print(
+            "error: source file %s not found; entry.png must sit in the "
+            "same directory as main.py (%s)" % (source, script_dir),
+            file=sys.stderr,
+        )
         return 1
-    os.makedirs(out_dir, exist_ok=True)
-    dst = os.path.join(out_dir, SOURCE)
-    shutil.copyfile(src, dst)
-    os.chmod(dst, 0o644)
-    src_hash = sha256_of(src)
-    dst_hash = sha256_of(dst)
-    if src_hash != dst_hash:
-        sys.stderr.write(
-            "error: sha256 mismatch after copy: %s != %s\n" % (dst_hash, src_hash))
+
+    output_dir = resolve_output_dir(argv)
+    os.makedirs(output_dir, exist_ok=True)
+    destination = os.path.join(output_dir, SOURCE_NAME)
+
+    shutil.copyfile(source, destination)
+    os.chmod(destination, 0o644)
+
+    source_hash = sha256_of(source)
+    dest_hash = sha256_of(destination)
+    if source_hash != dest_hash:
+        print(
+            "error: SHA-256 mismatch after copy: source %s != destination %s"
+            % (source_hash, dest_hash),
+            file=sys.stderr,
+        )
         return 1
-    print("copied %s -> %s (sha256 %s)" % (src, dst, dst_hash))
+
+    print("copied %s -> %s (sha256=%s)" % (source, destination, source_hash))
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    sys.exit(main(sys.argv))
